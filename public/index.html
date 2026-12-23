@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+<title>Pidibitka</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="game" width="960" height="640"></canvas>
+<div id="menu">
+  <div class="card">
+    <h1>PIDI<span>BITKA</span></h1>
+    <p>Malí tvorové, velký zmatek.</p>
+    <label>Přezdívka <input id="name" maxlength="14" placeholder="Pidi"></label>
+    <div class="row">
+      <label>Aréna <select id="map"><option value="0">Dvorek</option><option value="1">Sklad</option></select></label>
+      <label>Postav ve hře <select id="count"><option>2</option><option selected>4</option><option>6</option><option>8</option></select></label>
+    </div>
+    <button id="solo">Hrát proti botům</button>
+    <button id="duo">Dva na jedné klávesnici</button>
+    <button id="host" class="alt">Založit online místnost</button>
+    <div class="row">
+      <input id="code" maxlength="4" placeholder="KÓD">
+      <button id="join" class="alt">Připojit se</button>
+    </div>
+    <div id="error"></div>
+    <small><b>Hráč 1:</b> WASD nebo šipky, mezerník / myš = palba<br>
+    <b>Ve dvou:</b> 1. WASD + mezerník, 2. šipky + Enter<br>
+    <b>Esc</b> menu · <b>M</b> zvuk</small>
+  </div>
+</div>
+<div id="touch" hidden><div id="stick"><i></i></div><button id="fire">PAL</button></div>
+<script type="module" src="client.js"></script>
+</body>
+</html>

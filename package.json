@@ -1,0 +1,12 @@
+{
+  "name": "pidibitka",
+  "version": "0.1.0",
+  "description": "Pidibitka – multiplayerová arénová bitka v prohlížeči",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": { "ws": "^8.18.0" }
+}
